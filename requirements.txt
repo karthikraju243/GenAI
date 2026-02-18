@@ -1,0 +1,24 @@
+# Core LLM framework and orchestration
+langchain
+langgraph
+langchain-community
+langchain-text-splitters
+
+# Model providers
+langchain-openai
+langchain-google-genai
+openai
+google-generativeai
+
+# RAG essentials
+pypdf
+tiktoken
+
+# Vector DB
+chromadb
+langchain-chroma
+qdrant-client
+langchain-qdrant
+
+# Config / env loading
+python-dotenv
