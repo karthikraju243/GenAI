@@ -27,7 +27,7 @@ pip install -r requirements.txt
 ## Run
 
 ```bash
-python main.py
+python -m Langchain.task_001_bootstrap.main --provider groq --show-init-report --ui auto
 ```
 
 ## Environment Variables
@@ -43,6 +43,12 @@ Then update:
 ```env
 OPENAI_API_KEY=your_key_here
 GOOGLE_API_KEY=your_key_here
+GROQ_API_KEY=your_key_here
+DEFAULT_GEMINI_MODEL=gemini-1.5-flash
+DEFAULT_GROQ_MODEL=llama-3.3-70b-versatile
+GROQ_BASE_URL=https://api.groq.com/openai/v1
+LLM_TIMEOUT_SECONDS=30
+LLM_MAX_RETRIES=2
 ```
 
 ## Notes
