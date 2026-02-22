@@ -78,6 +78,27 @@ poetry.lock
 
 # Logs
 *.log
+logs/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Conda / local package dirs
+.conda/
+conda-meta/
+__pypackages__/
+
+# Local vector DB / runtime stores
+.chroma/
+chroma/
+chroma_db/
+.qdrant/
+qdrant_storage/
+*.sqlite
+*.sqlite3
+*.db
 
 # dotenv
 .env
