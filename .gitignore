@@ -1,0 +1,34 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+test.db
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Build/test
+coverage/
+htmlcov/
+*.log
+
+# Docker data
+infra/docker/data/

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartwork-api"
+version = "0.1.0"
+description = "AI SmartWork FastAPI backend"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "sqlalchemy>=2.0.30",
+  "psycopg[binary]>=3.2.0",
+  "pydantic>=2.8.0",
+  "pydantic-settings>=2.3.0",
+  "python-multipart>=0.0.9",
+  "passlib[bcrypt]>=1.7.4",
+  "PyJWT>=2.9.0",
+  "redis>=5.0.8",
+  "rq>=1.16.2",
+  "openai>=1.51.0",
+  "boto3>=1.35.0",
+  "pypdf>=5.0.0",
+  "pgvector>=0.3.4",
+  "email-validator>=2.2.0",
+  "httpx>=0.27.0",
+  "fastembed>=0.4.0",
+  "prometheus-client>=0.20.0",
+  "tenacity>=8.4.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.6.0"
+]
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

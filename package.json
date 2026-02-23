@@ -1,0 +1,11 @@
+{
+  "name": "smartwork-platform",
+  "private": true,
+  "scripts": {
+    "docker:up": "docker compose -f infra/docker/docker-compose.yml up --build",
+    "docker:down": "docker compose -f infra/docker/docker-compose.yml down",
+    "validate:local": "python scripts/validate_local_release.py",
+    "smoke": "python scripts/smoke_phase1_phase2.py",
+    "baseline:local": "python scripts/capture_performance_baseline.py"
+  }
+}

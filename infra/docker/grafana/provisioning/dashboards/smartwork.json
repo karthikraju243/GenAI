@@ -1,0 +1,15 @@
+{
+  "annotations": {"list": []},
+  "editable": true,
+  "panels": [
+    {
+      "type": "text",
+      "title": "SmartWork Local Dashboard",
+      "gridPos": {"h": 6, "w": 24, "x": 0, "y": 0},
+      "options": {"content": "Use Prometheus datasource to add API metrics panels."}
+    }
+  ],
+  "schemaVersion": 39,
+  "title": "SmartWork MVP",
+  "version": 1
+}

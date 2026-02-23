@@ -1,0 +1,88 @@
+:root {
+  --bg-1: #f6f7fb;
+  --bg-2: #e5ebf6;
+  --ink: #132238;
+  --ink-muted: #4a5d75;
+  --accent: #0d8c73;
+  --accent-2: #ff8d3a;
+  --card: rgba(255, 255, 255, 0.9);
+  --border: rgba(19, 34, 56, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-title), sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(13, 140, 115, 0.2), transparent 35%),
+    radial-gradient(circle at 90% 20%, rgba(255, 141, 58, 0.2), transparent 30%),
+    linear-gradient(160deg, var(--bg-1), var(--bg-2));
+}
+
+a {
+  color: inherit;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 8px 24px rgba(19, 34, 56, 0.08);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  background: #fff;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #2a3e58;
+}
+
+.small {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  font-family: var(--font-mono), monospace;
+}
